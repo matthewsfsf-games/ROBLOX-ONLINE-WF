@@ -134,8 +134,8 @@ canvas.addEventListener('touchstart',e=>{if(current?.id==='sim'){e.preventDefaul
 
 // ---- Online multiplayer (Supabase Realtime Broadcast + Presence) ----
 // Paste your Supabase Project URL and anon/public key here after following README.md.
-const SUPABASE_URL = 'PASTE_SUPABASE_PROJECT_URL_HERE';
-const SUPABASE_ANON_KEY = 'PASTE_SUPABASE_ANON_KEY_HERE';
+const SUPABASE_URL = 'https://pbxemfseudxjcjbvjnst.supabase.co/rest/v1/';
+const SUPABASE_ANON_KEY = 'sb_publishable_OPUlErxVkc3evzsjk3SdVA_Be3Io_CA';
 let sbClient=null, onlineChannel=null, onlineRoom='', onlinePlayerId=(crypto.randomUUID?crypto.randomUUID():String(Math.random()).slice(2)), onlineName='Player', onlinePlayers={}, onlineProgress=0, onlineOpponentProgress=0, onlineRunning=false, onlineFinished=false, onlineFrame=0, onlineLast=0, onlineHolding=false, onlineWinner='', onlineLastBroadcast=0;
 const onlineCanvas=$('#onlineCanvas'), octx=onlineCanvas.getContext('2d');
 function onlineMsg(msg){$('#onlineStatus').textContent=msg}
